@@ -8,3 +8,24 @@ As a result of **AssignmentBuddy** students will able to create a person profile
 
 University students face inconvenience in finding partners and often forced to group up with strangers with different goals and ambitions. Once students are grouped up in this manner, they often have conflicts with each other, as some members target for distinction projects and others target for credit projects. This conflicts that occur in-between members of the group will dissolve group's activities to a point that they will no longer contribute to completion of the group assignment. This is the core reason for an dysfunctional group, i.e members having different goals with one another. 
 
+##Initial Architecture 
+
+##Scope/Initial Requirements
+
+##Cost Estimation and Funding strategy
+
+##Release Plan
+
+##Risks
+
+##Assumptions 
+
+##Software Development Process
+
+##Other Project Details 
+
+###a. team makeup (resourcing plan)
+###b. budget constraints
+###c. communication plans
+
+ 
