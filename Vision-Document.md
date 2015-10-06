@@ -35,8 +35,7 @@ University students face inconvenience in finding partners and often forced to g
 
 ##Other Project Details 
 
-Team makeup (resourcing plan)
-----------------
+###Team makeup (resourcing plan)
 
 The development team is as follow
 
@@ -45,13 +44,11 @@ The development team is as follow
 - Jaimin Shah
 - Shameera Nissanka 
 
-Budget constraints
-----------------
+###Budget constraints
 
 As the project at this point is self invested, the budget constraints are also limited. However, budget on resource allocation (for web hosting) is done individually. 
 
-Communication plans
-----------------
+###Communication plans
 
 Communication will be done predominantly through **Slack** 
  
