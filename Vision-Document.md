@@ -12,6 +12,17 @@ University students face inconvenience in finding partners and often forced to g
 
 ##Scope/Initial Requirements
 
+**AssignmentBuddy** will aim to provide these solutions 
+
+- Students be able to create their profile using their college email address
+- Students be able to customise their profile for their likings
+- Students be able to create assignment groups and set a group target goal
+- Admin Student be able to set the number of students for that created group
+- Admin Students be able to invite other students to join in to the group
+- Students be able to join into available (not-full) groups
+- Students be able to browse the lobby and find a group he/she likes
+- Admin Student be able to remove a student from a group.
+
 ##Cost Estimation and Funding strategy
 
 ##Release Plan
