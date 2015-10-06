@@ -50,5 +50,5 @@ As the project at this point is self invested, the budget constraints are also l
 
 ###Communication plans
 
-Communication will be done predominantly through **Slack** 
+Communication will be done predominantly through **Slack** and **Trello**
  
