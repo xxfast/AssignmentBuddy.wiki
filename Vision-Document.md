@@ -3,3 +3,8 @@
 **AssignmentBuddy** aims to be a web based software solution for those who seek partners to complete their assignments with, throughout their university courses. University students face inconvenience in finding partners and often forced to group up with strangers with different goals and ambitions, which cause decline in productivity as a group. AssignmentBuddy will bridge this gap, and unite people with a similar goals together
 
 As a result of **AssignmentBuddy** students will able to create a person profile on our web services, customise it, create assignment groups and invite other people to join into the groups. We plan to make this software solution to be able to provide above mentioned services with highest satisfaction. 
+
+##Problem
+
+University students face inconvenience in finding partners and often forced to group up with strangers with different goals and ambitions. Once students are grouped up in this manner, they often have conflicts with each other, as some members target for distinction projects and others target for credit projects. This conflicts that occur in-between members of the group will dissolve group's activities to a point that they will no longer contribute to completion of the group assignment. This is the core reason for an dysfunctional group, i.e members having different goals with one another. 
+
