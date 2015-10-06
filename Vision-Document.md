@@ -1,4 +1,4 @@
-## # Executive Summary
+##Executive Summary
 
 **AssignmentBuddy** aims to be a web based software solution for those who seek partners to complete their assignments with, throughout their university courses. University students face inconvenience in finding partners and often forced to group up with strangers with different goals and ambitions, which cause decline in productivity as a group. AssignmentBuddy will bridge this gap, and unite people with a similar goals together
 
