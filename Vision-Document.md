@@ -23,6 +23,8 @@ University students face inconvenience in finding partners and often forced to g
 - Students be able to browse the lobby and find a group he/she likes
 - Admin Student be able to remove a student from a group.
 
+![](https://www.dropbox.com/s/6u2oep4xe0w453e/Distinction%20Tasks%207.2%20Usecases.png)
+
 ##Cost Estimation and Funding strategy
 
 ##Release Plan
