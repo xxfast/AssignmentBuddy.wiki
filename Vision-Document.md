@@ -45,6 +45,7 @@ The development team is as follow
 - Srisaiyeegharan Kidnapillai
 - Jaimin Shah
 - Shameera Nissanka 
+- Hashan Ranatunge
 
 ###Budget constraints
 
