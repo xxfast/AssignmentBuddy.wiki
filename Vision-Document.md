@@ -25,6 +25,10 @@ University students face inconvenience in finding partners and often forced to g
 
 ![](http://i.imgur.com/wDn6ZgF.png)
 
+Vision Board 
+
+![](http://i.imgur.com/pCGbadl.jpg)
+
 ##Cost Estimation and Funding strategy
 
 ##Release Plan
