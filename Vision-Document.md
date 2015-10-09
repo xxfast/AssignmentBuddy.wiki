@@ -35,7 +35,12 @@ Vision Board
 
 ##Risks
 
-##Assumptions 
+##Assumptions
+
+- The users have basic computer literacy. (Having a basic idea on how to use simple web applications.)
+- The users have access to an internet connection.
+- The users are full-time/part-time college students.
+- The users know how to use a web browser. (Firefox, Chrome...)
 
 ##Software Development Process
 
