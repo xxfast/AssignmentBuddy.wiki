@@ -9,10 +9,10 @@ As a result of **AssignmentBuddy** students will able to create a person profile
 University students face inconvenience in finding partners and often forced to group up with strangers with different goals and ambitions. Once students are grouped up in this manner, they often have conflicts with each other, as some members target for distinction projects and others target for credit projects. This conflicts that occur in-between members of the group will dissolve group's activities to a point that they will no longer contribute to completion of the group assignment. This is the core reason for an dysfunctional group, i.e members having different goals with one another. 
 
 ##Initial Architecture 
-**AssignmentBuddy** will be using various architectures such as Html, css, php and MySql engine using Apache Webserver.
-- Html known as the HyperText Markup Language will be used to make the documents of AssignmentBuddy on the world wide web. 
-- css known as the cascading style sheets is a style sheet language used for describing the presentation of the AssignmentBuddy documents written in a markup language.
-- php known as the Hypertext Preprocessor will be used to embed into html.
+**AssignmentBuddy** will be using various technologies such as HTML, CSS, PHP and MySQL using Apache Webserver.
+- HTML known as the HyperText Markup Language will be used to make the documents of AssignmentBuddy on the world wide web. 
+- CSS known as the cascading style sheets is a style sheet language used for describing the presentation of the AssignmentBuddy documents written in a markup language.
+- PHP known as the Hypertext Preprocessor will be used to embed into html and build the back end to connect to the database.
 - MySql engine will be used to store the database of the students registered on AssignmentBuddy. 
 
 ##Scope/Initial Requirements
