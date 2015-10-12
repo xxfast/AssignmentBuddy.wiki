@@ -48,10 +48,10 @@ Altogether if we get a rough total, the project cost would be in the range of 20
 The following assumptions were made in preparing for the AssignmentBuddy project plan:
 
 . 1)  Students are willing to take advantage of the functionality offered by the AssignmentBuddy project
-.        - The users have basic computer literacy. (Having a basic idea on how to use simple web applications.)
-.        - The users have access to an internet connection.
-.        - The users are full-time/part-time college students.
-.        - The users know how to use a web browser. (Firefox, Chrome...)
+        - The users have basic computer literacy. (Having a basic idea on how to use simple web applications.)
+        - The users have access to an internet connection.
+        - The users are full-time/part-time college students.
+        - The users know how to use a web browser. (Firefox, Chrome...)
 
 . 2)  All project team members will be available as needed to complete project tasks and objectives.
 . 3)  Assigned team members will participate in the timely execution of the Project Plan (i.e., timely approval    cycles and meeting when required).
