@@ -45,7 +45,7 @@ Altogether if we get a rough total, the project cost would be in the range of 20
 ##Risks
 
 ##Assumptions
-. The following assumptions were made in preparing for the AssignmentBuddy project plan:
+The following assumptions were made in preparing for the AssignmentBuddy project plan:
 
 .   Students are willing to take advantage of the functionality offered by the AssignmentBuddy project
         - The users have basic computer literacy. (Having a basic idea on how to use simple web applications.)
