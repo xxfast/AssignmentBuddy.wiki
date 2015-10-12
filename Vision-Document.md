@@ -36,6 +36,10 @@ Vision Board
 
 ##Cost Estimation and Funding strategy
 
+For this project the funding strategy my group members and I have chosen is Self Funding. There are many costs that we have to meet up with when making this project work. Mainly one thing is the cost of the website, to make it go live. Then there's the cost to build a server for the website and the cost for maintaining the server, because our project is mainly based on a database so a server is essential. Then there are costs for like domain name registration, website hosting, use of hiring web professional services, etc...
+Altogether if we get a rough total, the project cost would be in the range of 200-400 AUD.
+
+
 ##Release Plan
 
 ##Risks
@@ -48,6 +52,8 @@ Vision Board
 - The users know how to use a web browser. (Firefox, Chrome...)
 
 ##Software Development Process
+
+
 
 ##Other Project Details 
 
