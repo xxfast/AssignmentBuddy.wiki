@@ -42,7 +42,26 @@ Altogether if we get a rough total, the project cost would be in the range of 20
 
 ##Release Plan
 
-##Risks
+# ##Risks
+## Project Risks
+1. Executives fail to support project: Project objectives may be hampered as a result of lack of support from the project executives.
+2. Scope is ill defined: Scope of the project not defined properly.
+3. Estimates are inaccurate: Inaccurate estimation of the completion time may result in project not being completed in due time. 
+4. Activities missing from scope: Necessary activities the team members should be aware of are never brought to the table. 
+5. Change management Overload: Large number of change requests thrown at the project changes the nature of how the team behaves towards the project. 
+6. Inaccurate change priorities: When low priority changes are prioritized, this results in project not being completed to high standards at the end of the sprint. 
+7. Project team misunderstand communications: When requirements are not defined properly, team members tend to misunderstand the requirements and this results in a gap between expectations and requirements. 
+8. Team members with negative attitude: Team members with negative attitude towards the project may actively or passively sabotage the project efforts. 
+9. Design lacks flexibility: When changes are thrown at the project, it would be costly and time consuming unless the design is flexible.
+10. Technology components aren't fit for purpose: Technology components the team is working with are of low quality, which results in time consuming and disruptions.
+
+## Mitigation Strategies
+1. Assume/Accept: When there is a particular risk, ensure that you acknowledge the existence of that risk and make required decisions along with the team leaders approval to accept the risk and its shortcomings without engaging in special efforts to control it. 
+2. Avoid: Adjust program requirements or constraints to eliminate or reduce the risk. This adjustment could be accommodated by a change in funding, schedule, or technical requirements.
+3. Control: Implement actions to minimize the impact or likelihood of the risk.
+4. Transfer: Reassign organizational accountability, responsibility, and authority to another stakeholder willing to accept the risk.
+5. Watch/Monitor: Monitor the environment for changes that affect the nature and/or the impact of the risk.
+
 
 ##Assumptions
 The following assumptions were made in preparing for the AssignmentBuddy project plan:
