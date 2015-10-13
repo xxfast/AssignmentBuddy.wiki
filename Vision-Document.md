@@ -84,7 +84,7 @@ The following assumptions were made in preparing for the AssignmentBuddy project
 
 ## Software Development Process
 
-![](http://postimg.org/image/e7vqc3m5l/)
+![](http://i.imgur.com/lU3Icfm.png?1)
 
 
 ## Other Project Details 
