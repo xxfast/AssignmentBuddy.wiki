@@ -42,6 +42,14 @@ Altogether if we get a rough total, the project cost would be in the range of 20
 
 ## Release Plan
 
+Assignment buddy project will consist of two sprints,
+- Sprint 1 is to be done from 9th to 15th October 
+- Sprint 2 is to be done from 16th to 23rd October
+Each sprint runs approximately for one week
+Expected release date for the final product - 28th October 2015
+- Product will be presented on the actual release date.
+
+
 ## Risks
 
 ### Project Risks
