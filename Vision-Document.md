@@ -90,6 +90,10 @@ The following assumptions were made in preparing for the AssignmentBuddy project
 .   All project participants will abide by the guidelines identified within this plan.
 .  The Project Plan may change as new information and issues are revealed.
 
+## Architecture 
+
+![](http://i.imgur.com/xdfkKBc.jpg)
+
 ## Software Development Process
 
 ![](http://i.imgur.com/lU3Icfm.png?2)
